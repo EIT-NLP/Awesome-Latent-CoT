@@ -795,6 +795,8 @@ For most recent **Efficient Reasoning** research, see [Awesome-Efficient-Reasoni
 [awesome-latent-refinement](https://github.com/matinaghaei/awesome-latent-refinement): research on iterative latent reasoning, recurrent refinement, and inference-time computation.
 
 
+[Looped-Transformers](https://github.com/Hoyant-Su/Looped-Transformers): 250-page survey ([DOI](https://doi.org/10.6084/m9.figshare.35397742)) and [interactive portal](https://hoyant-su.github.io/Looped-Transformers/) covering 670 works, 166 repos, and 77 Hugging Face checkpoints on looped / recurrent-depth transformers.
+
 ## Acknowledgements
 
 If We’ve accidentally missed your papers on the list, please reach out to us, and we’ll make sure to add them as soon as possible!
