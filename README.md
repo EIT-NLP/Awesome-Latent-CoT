@@ -446,6 +446,8 @@ If you find our survey useful for your research, please consider citing the foll
 
 - **A Dual-Path Architecture for Scaling Compute and Capacity in LLMs**  
   *Markus Frey, Behzad Shomali, Joachim Koehler, Mehdi Ali*. [[pdf](https://arxiv.org/pdf/2605.30202)], 2026.05. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/Dual--Path-blue)
+- **LEV: Thinking Fast and Deep with Looped Decision Models**  
+  *Dingjie Song, Zhiling Yan, Yuxuan Zhang, Lichao Sun*. [[pdf](https://arxiv.org/pdf/2610.20951)], [[code](https://github.com/OpenLAIR/lev)], [[model](https://huggingface.co/collections/songdj/lev)], 2026.10. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/LEV-blue)
 
 #### Representational CoT
 
