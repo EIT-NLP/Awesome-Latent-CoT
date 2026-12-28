@@ -783,6 +783,8 @@ If you find our survey useful for your research, please consider citing the foll
   *Jingjing Wang, Xiwen Chen, Wenhui Zhu, Huayu Li, Zhengxiao He, Feiyang Cai et al.*. [[pdf](https://arxiv.org/pdf/2605.15315)], 2026.05. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/Multi--Rubric_Latent_Reasoning-blue)
 - **ATLAS: Agentic or Latent Visual Reasoning? One Word is Enough for Both**  
   *Ziyu Guo, Rain Liu, Xinyan Chen, Pheng-Ann Heng*. [[pdf](https://arxiv.org/pdf/2605.15198)], 2026.05. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/ATLAS-blue)
+- **Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation**  
+  *Zhanshuo Cao, Jiakai Tang, Yuqi Zhou, Sunhao Dai, Jun Xu*. [[pdf](https://arxiv.org/pdf/2610.30128)], [[code](https://github.com/Elpmis117/LoopRec)], 2026.10. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/LoopRec-blue)
 
 ## Resources
 
