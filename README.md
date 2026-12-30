@@ -58,14 +58,31 @@ This approach brings AI closer to human-like cognition, enabling faster, more fl
 If you find our survey useful for your research, please consider citing the following paper:
 
 ```bibtex
-@article{eit2025latentcot,
-      title={Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning}, 
-      author={Xinghao Chen and Anhao Zhao and Heming Xia and Xuan Lu and Hanlin Wang and Yanjun Chen and Wei Zhang and Jian Wang and Wenjie Li and Xiaoyu Shen},
-      year={2025},
-      eprint={2505.16782},
-      archivePrefix={arXiv},
-      primaryClass={cs.CL},
-      url={https://arxiv.org/abs/2505.16782}, 
+@inproceedings{chen-etal-2026-reasoning-beyond,
+    title = "Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning",
+    author = "Chen, Xinghao  and
+      Zhao, Anhao  and
+      Xia, Heming  and
+      Lu, Xuan  and
+      Wang, Hanlin  and
+      Chen, Yanjun  and
+      Zhang, Wei  and
+      Wang, Jian  and
+      Li, Wenjie  and
+      Shen, Xiaoyu",
+    editor = "Lee, Hung-Yi  and
+      Dev, Sunipa  and
+      Li, Jessy  and
+      Elliott, Desmond",
+    booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
+    month = oct,
+    year = "2026",
+    address = "Budapest, Hungary",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.findings-emnlp.55/",
+    doi = "10.18653/2026.findings-emnlp.55",
+    pages = "1125--1143",
+    ISBN = "979-8-89176-462-0"
 }
 ```
 
