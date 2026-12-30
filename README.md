@@ -788,6 +788,9 @@ If you find our survey useful for your research, please consider citing the foll
 - **Think Harder Where It Matters: Item-Level Adaptive Recursion for Sequential Recommendation**  
   *Zhanshuo Cao, Jiakai Tang, Yuqi Zhou, Sunhao Dai, Jun Xu*. [[pdf](https://arxiv.org/pdf/2610.30128)], [[code](https://github.com/Elpmis117/LoopRec)], 2026.10. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/LoopRec-blue)
 
+- **LatComm: Reusable Context Compression for Latent Communication between Large Language Models**  
+  *Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao*. [[pdf](https://arxiv.org/pdf/2610.26840)], [[code](https://github.com/huawei-lin/LatComm)], 2026.10. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/LatComm-blue) ![](https://img.shields.io/badge/Latent_Communication-lightgray)
+
 ## Resources
 
 For most recent **Efficient Reasoning** research, see [Awesome-Efficient-Reasoning](https://github.com/hemingkx/Awesome-Efficient-Reasoning), and [Awesome-Efficient-Reasoning-Models](https://github.com/fscdc/Awesome-Efficient-Reasoning-Models) [[Paper](https://arxiv.org/pdf/2504.10903)].
