@@ -60,20 +60,8 @@ If you find our survey useful for your research, please consider citing the foll
 ```bibtex
 @inproceedings{chen-etal-2026-reasoning-beyond,
     title = "Reasoning Beyond Language: A Comprehensive Survey on Latent Chain-of-Thought Reasoning",
-    author = "Chen, Xinghao  and
-      Zhao, Anhao  and
-      Xia, Heming  and
-      Lu, Xuan  and
-      Wang, Hanlin  and
-      Chen, Yanjun  and
-      Zhang, Wei  and
-      Wang, Jian  and
-      Li, Wenjie  and
-      Shen, Xiaoyu",
-    editor = "Lee, Hung-Yi  and
-      Dev, Sunipa  and
-      Li, Jessy  and
-      Elliott, Desmond",
+    author = "Chen, Xinghao and Zhao, Anhao and Xia, Heming and Lu, Xuan and Wang, Hanlin and Chen, Yanjun and Zhang, Wei and Wang, Jian and Li, Wenjie and Shen, Xiaoyu",
+    editor = "Lee, Hung-Yi and Dev, Sunipa and Li, Jessy and Elliott, Desmond",
     booktitle = "Findings of the {A}ssociation for {C}omputational {L}inguistics: {EMNLP} 2026",
     month = oct,
     year = "2026",
