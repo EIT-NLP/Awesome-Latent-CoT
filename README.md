@@ -472,6 +472,8 @@ If you find our survey useful for your research, please consider citing the foll
 
 - **LoRi: Low-Rank Distillation for Implicit Reasoning**  
   *Ryan Solgi, Jiayi Tian, Zheng Zhang*. [[pdf](https://arxiv.org/pdf/2606.05315)], 2026.06. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/LoRi-blue)
+- **PILOT: Planning via Internalized Latent Optimization Trajectories for Large Language Models**<br>
+  *Haoyu Zheng, Yun Zhu, Yuqian Yuan, Bo Yuan, Wenqiao Zhang, Siliang Tang, Jun Xiao*. [[pdf](https://aclanthology.org/2026.acl-long.236.pdf)], [[code](https://github.com/Chihaya-Anon-chan/PILOT)], 2026.01. ![](https://img.shields.io/badge/ACL2026-orange) ![](https://img.shields.io/badge/PILOT-blue)
 - **MIRAGE: Mobile Agents with Implicit Reasoning and Generative World Models**  
   *Zhichao Yang, Yuanze Hu, Haojie Hao, Longkun Hao, Dongshuo Huang, Hongyu Lin et al.*. [[pdf](https://arxiv.org/pdf/2606.04627)], 2026.06. ![](https://img.shields.io/badge/Arxiv-orange) ![](https://img.shields.io/badge/MIRAGE-blue)
 - **Transformers Provably Learn to Internalize Chain-of-Thought**  
